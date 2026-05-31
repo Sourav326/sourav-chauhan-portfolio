@@ -1,0 +1,24 @@
+[
+  {
+    "id": "modernizing-laravel-apps",
+    "title": "Modernizing Laravel Applications For Product Teams",
+    "slug": "modernizing-laravel-apps",
+    "excerpt": "Practical notes on improving older Laravel applications with cleaner APIs, better deployment discipline, and modern frontend integration.",
+    "content": "Legacy Laravel applications can become strong product platforms when the modernization work is approached in layers.\n\nThe first layer is stability: improve authentication flows, isolate risky business logic, and add clear API boundaries. The second layer is performance: review database indexes, remove unnecessary queries, and make background jobs explicit. The third layer is delivery: deploy with predictable server configuration, process management, SSL, and logging.\n\nOnce those foundations are steady, React or Next.js can be introduced without rewriting everything at once. This kind of incremental modernization keeps business value moving while the product becomes easier to scale.",
+    "tags": ["Laravel", "Architecture", "SaaS"],
+    "published": true,
+    "createdAt": "2026-05-31T00:00:00.000Z",
+    "updatedAt": "2026-05-31T00:00:00.000Z"
+  },
+  {
+    "id": "aws-deployment-checklist",
+    "title": "A Clean AWS EC2 Deployment Checklist For Next.js And Node.js",
+    "slug": "aws-deployment-checklist",
+    "excerpt": "A compact deployment checklist covering EC2, Nginx, PM2, domains, SSL, and the operational details that make an app feel production-ready.",
+    "content": "A clean EC2 deployment starts before the first build command. The server should have a predictable Node.js version, a locked firewall, Nginx configured as the reverse proxy, and PM2 managing the application process.\n\nAfter the app builds successfully, configure the domain, enable SSL with Certbot, and verify that the app restarts after a reboot. Logs should be easy to inspect, environment variables should be outside the repository, and deployment commands should be repeatable.\n\nThese details are simple, but together they separate a demo from a production-ready application.",
+    "tags": ["AWS", "Next.js", "DevOps"],
+    "published": true,
+    "createdAt": "2026-05-31T00:00:00.000Z",
+    "updatedAt": "2026-05-31T00:00:00.000Z"
+  }
+]
